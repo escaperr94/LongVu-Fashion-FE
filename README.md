@@ -3,6 +3,8 @@
 Modern full-stack fashion e-commerce web application built with **Next.js 14** and **Tailwind CSS**, featuring a **personalized SVD Recommendation System** and **AI Virtual Try-On (IDM-VTON)**.
 
 > **Backend & Recommendation System Repository**: [dangnq2501/Fashion](https://github.com/dangnq2501/Fashion) (Spring Boot API, FastAPI SVD Recommendation Service, MySQL, and Docker Compose orchestration)
+>
+> **Media Feature**: Selected as a student project showcase by VNU-UET's Artificial Intelligence program and briefly featured on **VTV1** national television ([Watch VTV1 segment](https://www.facebook.com/reel/494170900403440)).
 
 ---
 
@@ -21,9 +23,9 @@ Click the preview below or use the direct link to watch the full 720p HD walkthr
 | :---: | :---: |
 | ![Catalog & Filters](docs/preview-catalog.jpg) | ![Recommendation System](docs/preview-recommendation.jpg) |
 
-| AI Virtual Try-On (IDM-VTON) | Storefront Landing |
+| AI Virtual Try-On (IDM-VTON) | Featured on VTV1 (VNU-UET AI Program) |
 | :---: | :---: |
-| ![Virtual Try-On](docs/preview-vton.jpg) | ![Storefront](docs/preview-storefront.jpg) |
+| ![Virtual Try-On](docs/preview-vton.jpg) | [![VTV1 Broadcast Feature](docs/vtv1-feature.jpg)](https://www.facebook.com/reel/494170900403440) |
 
 ---
 
