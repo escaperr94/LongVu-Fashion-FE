@@ -4,7 +4,7 @@ Modern full-stack fashion e-commerce web application built with **Next.js 14** a
 
 > **Backend & Recommendation System Repository**: [dangnq2501/Fashion](https://github.com/dangnq2501/Fashion) (Spring Boot API, FastAPI SVD Recommendation Service, MySQL, and Docker Compose orchestration)
 >
-> **Student Showcase**: Selected by VNU-UET's Artificial Intelligence program and shown in a brief **VTV1** segment introducing the AI major ([1:15 - 1:18](https://www.facebook.com/reel/494170900403440?t=75)).
+> **Student Showcase**: Selected by VNU-UET's Artificial Intelligence program and shown in a brief **VTV1** segment introducing the AI major ([1:15 - 1:18](https://www.facebook.com/UET.VNUH/videos/494170900403440/?start=75)).
 
 ---
 
@@ -25,7 +25,7 @@ Click the preview below or use the direct link to watch the full 720p HD walkthr
 
 | AI Virtual Try-On (IDM-VTON) | Shown on VTV1 (1:15 - 1:18) |
 | :---: | :---: |
-| ![Virtual Try-On](docs/preview-vton.jpg) | [![VTV1 Broadcast Clip](docs/vtv1-feature.jpg)](https://www.facebook.com/reel/494170900403440?t=75) |
+| ![Virtual Try-On](docs/preview-vton.jpg) | [![VTV1 Broadcast Clip](docs/vtv1-feature.jpg)](https://www.facebook.com/UET.VNUH/videos/494170900403440/?start=75) |
 
 ---
 
