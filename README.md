@@ -23,7 +23,7 @@ Click the preview below or use the direct link to watch the full 720p HD walkthr
 | :---: | :---: |
 | ![Catalog & Filters](docs/preview-catalog.jpg) | ![Recommendation System](docs/preview-recommendation.jpg) |
 
-| AI Virtual Try-On (IDM-VTON) | Shown on VTV1 (1:15 - 1:18) |
+| AI Virtual Try-On (IDM-VTON) | Shown on VTV1 (1:15 - 1:21) |
 | :---: | :---: |
 | ![Virtual Try-On](docs/preview-vton.jpg) | [![VTV1 Broadcast Clip](docs/vtv1-feature.jpg)](https://www.youtube.com/watch?v=YAh8xGLZcRs&t=75s) |
 
